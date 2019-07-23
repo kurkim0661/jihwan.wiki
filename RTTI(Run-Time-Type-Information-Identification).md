@@ -45,3 +45,36 @@ int main()
 
     std::cout << m[typeid(int)] << '\n' ;
 }
+
+다음과 같이 map에 저장하기 위한 방식으로 사용할 수도 있지만 
+자식 부모간의 상속에서 안정성을 확보하기 위해 쓰일 수 있다.
+
+class A {
+
+public:
+
+ virtual void vf(){}
+
+};
+
+class B : public A {};
+
+class C : public A {};
+
+class D : public A {};
+
+int main() {
+
+ A *a[]={&B(), &C(), &D()};
+
+ cout<< typeid(*a[0]).name() << endl;
+
+ cout<< typeid(*a[1]).name() << endl;
+
+ cout<< typeid(*a[2]).name() << endl;
+
+}
+
+다음과 같이 A로 형변환을 했지만 결과는 class B,C,D를 나타낸다.
+
+
