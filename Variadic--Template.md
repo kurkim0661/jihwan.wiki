@@ -2,9 +2,9 @@
 
  가변인자 템플릿은 템플릿의 타입 인자의 종류 및 개수가 가변적인 것을 말한다.
 
-#include<iostream>
+`#include <iostream>`
 
-template <typename T , typename ... types>
+`template <typename T , typename ... types>`
 
 void foo() {
 
