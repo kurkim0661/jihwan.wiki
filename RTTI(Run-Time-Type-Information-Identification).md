@@ -53,25 +53,25 @@ class A {
 
 public:
 
- virtual void vf(){}
+ `virtual void vf(){}`
 
 };
 
-class B : public A {};
+`class B : public A {};`
 
-class C : public A {};
+`class C : public A {};`
 
-class D : public A {};
+`class D : public A {};`
 
 int main() {
 
- A *a[]={&B(), &C(), &D()};
+` A *a[]={&B(), &C(), &D()};`
 
- cout<< typeid(*a[0]).name() << endl;
+` cout<< typeid(*a[0]).name() << endl;`
 
- cout<< typeid(*a[1]).name() << endl;
+ `cout<< typeid(*a[1]).name() << endl;`
 
- cout<< typeid(*a[2]).name() << endl;
+ `cout<< typeid(*a[2]).name() << endl;`
 
 }
 
