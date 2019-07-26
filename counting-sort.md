@@ -2,6 +2,7 @@
 따라서 굉장히 커지는 상황이 벌어질 수 있다. 상황에 따라서 해야할듯... 카운팅 소트가 안된다면 퀵소트가 좋은 대안이 될 것!
 
 void countSort(vector <int>& arr) 
+
 { 
     int max = *max_element(arr.begin(), arr.end()); 
     int min = *min_element(arr.begin(), arr.end()); 
@@ -25,6 +26,7 @@ void countSort(vector <int>& arr)
 } 
   
 void printArray(vector <int> & arr)  
+
 {  
     for (int i=0; i < arr.size(); i++)  
         cout << arr[i] << " ";  
@@ -32,6 +34,7 @@ void printArray(vector <int> & arr)
 } 
   
 int main() 
+
 { 
     vector<int> arr = {-5, -10, 0, -3, 8, 5, -1, 10}; 
     countSort (arr); 
