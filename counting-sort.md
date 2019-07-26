@@ -28,6 +28,7 @@ void countSort(vector <int>& arr)
 void printArray(vector <int> & arr)  
 
 {  
+
     for (int i=0; i < arr.size(); i++)  
         cout << arr[i] << " ";  
     cout << "\n";  
@@ -36,6 +37,7 @@ void printArray(vector <int> & arr)
 int main() 
 
 { 
+
     vector<int> arr = {-5, -10, 0, -3, 8, 5, -1, 10}; 
     countSort (arr); 
     printArray (arr); 
